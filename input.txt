@@ -1,0 +1,17 @@
+ADD_CHILD Margaret Bill Male
+ADD_CHILD Margaret Charlie Male
+ADD_CHILD Margaret Percy Male
+ADD_CHILD Margaret Ginerva Female
+
+ADD_CHILD Ginerva Lily Female
+ADD_CHILD Ginerva Albus Male
+
+GET_RELATIONSHIP Bill Siblings
+GET_RELATIONSHIP Margaret Son
+GET_RELATIONSHIP Margaret Daughter
+GET_RELATIONSHIP Lily Maternal-Uncle
+GET_RELATIONSHIP Lily Maternal-Aunt
+GET_RELATIONSHIP Albus Paternal-Uncle
+GET_RELATIONSHIP Albus Paternal-Aunt
+GET_RELATIONSHIP Lily Sister-In-Law
+GET_RELATIONSHIP Lily Brother-In-Law
